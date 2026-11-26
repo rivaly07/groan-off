@@ -16,7 +16,7 @@ One original one-line dad joke for The One-Liner Groan-Off, plus the program tha
 python3 main.py
 ```
 
-`main.py` writes the line to `/output/entry.txt` (or to `output/entry.txt` when `/output` is not writable), one line, 93 characters, well inside the 140-character gate.
+`main.py` writes the line to `/output/entry.txt` (or to `output/entry.txt` when `/output` is not writable), one line, 89 characters, well inside the 140-character gate.
 
 ---
 
