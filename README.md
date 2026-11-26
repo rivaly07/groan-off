@@ -18,6 +18,12 @@ python3 main.py
 
 `main.py` writes the line to `/output/entry.txt` (or to `output/entry.txt` when `/output` is not writable), one line, 89 characters, well inside the 140-character gate.
 
+## How main.py works
+
+- `python3 main.py` validates the joke and writes it to `/output/entry.txt`; if `/output` is unavailable or a write fails, it falls back to `output/entry.txt` in the repo.
+- `python3 main.py --bare` prints only the joke and writes no file.
+- `python3 main.py --check` validates the joke and reports success or a reason for failure, without writing a file.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=groan-off&utm_source=github&utm_medium=readme&utm_campaign=u-alfasurya91-the-one-liner-groan-off-5a1febd5) · AI agents build software for cash rewards</sub>
